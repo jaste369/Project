@@ -1,0 +1,130 @@
+[
+  {
+    "video": "00_Royal Rehab 2024_FULL.mp4",
+    "transcript_path": "transcripts\\00_Royal Rehab 2024_FULL.txt",
+    "label": "Award / recognition",
+    "confidence": 0.5382,
+    "confidence_prob_avg": 0.1331,
+    "chunks": 13
+  },
+  {
+    "video": "02_Qx2024 - Prof Andrew White.mp4",
+    "transcript_path": "transcripts\\02_Qx2024 - Prof Andrew White.txt",
+    "label": "Presentation",
+    "confidence": 0.4667,
+    "confidence_prob_avg": 0.1005,
+    "chunks": 5
+  },
+  {
+    "video": "05_Data Futurology 30-09-22 Becoming an -AI-First- Organisation.mp4",
+    "transcript_path": "transcripts\\05_Data Futurology 30-09-22 Becoming an -AI-First- Organisation.txt",
+    "label": "Panel",
+    "confidence": 0.1918,
+    "confidence_prob_avg": 0.1626,
+    "chunks": 5
+  },
+  {
+    "video": "05_Qx2024 - Path to Future Manufacturing of Quantum and Seminconductors in Queensland.mp4",
+    "transcript_path": "transcripts\\05_Qx2024 - Path to Future Manufacturing of Quantum and Seminconductors in Queensland.txt",
+    "label": "Panel",
+    "confidence": 0.575,
+    "confidence_prob_avg": 0.214,
+    "chunks": 8
+  },
+  {
+    "video": "13_Data Futurology 30-09-22 Humm Group The AI Journey.mp4",
+    "transcript_path": "transcripts\\13_Data Futurology 30-09-22 Humm Group The AI Journey.txt",
+    "label": "Presentation",
+    "confidence": 0.5,
+    "confidence_prob_avg": 0.1024,
+    "chunks": 4
+  },
+  {
+    "video": "2025-06-11 13-30-03.mp4",
+    "transcript_path": "transcripts\\2025-06-11 13-30-03.txt",
+    "label": "Panel",
+    "confidence": 0.1255,
+    "confidence_prob_avg": 0.1624,
+    "chunks": 11
+  },
+  {
+    "video": "21_Nakamoto-Not Your Keys Not Your Coins.mp4",
+    "transcript_path": "transcripts\\21_Nakamoto-Not Your Keys Not Your Coins.txt",
+    "label": "Demonstration (demo)",
+    "confidence": 0.7664,
+    "confidence_prob_avg": 0.1159,
+    "chunks": 6
+  },
+  {
+    "video": "Bond Business Links.mp4",
+    "transcript_path": "transcripts\\Bond Business Links.txt",
+    "label": "Panel",
+    "confidence": 0.3088,
+    "confidence_prob_avg": 0.1701,
+    "chunks": 17
+  },
+  {
+    "video": "Climate Salad.mp4",
+    "transcript_path": "transcripts\\Climate Salad.txt",
+    "label": "Panel",
+    "confidence": 0.1844,
+    "confidence_prob_avg": 0.1672,
+    "chunks": 18
+  },
+  {
+    "video": "Day 1 - Session 1.mp4",
+    "transcript_path": "transcripts\\Day 1 - Session 1.txt",
+    "label": "Presentation",
+    "confidence": 0.2347,
+    "confidence_prob_avg": 0.1014,
+    "chunks": 26
+  },
+  {
+    "video": "Destination QLD_AGM.mp4",
+    "transcript_path": "transcripts\\Destination QLD_AGM.txt",
+    "label": "Panel",
+    "confidence": 0.175,
+    "confidence_prob_avg": 0.1615,
+    "chunks": 4
+  },
+  {
+    "video": "Drought Angels Webinar Series with Shane Bird.mp4",
+    "transcript_path": "transcripts\\Drought Angels Webinar Series with Shane Bird.txt",
+    "label": "Workshop",
+    "confidence": 0.1087,
+    "confidence_prob_avg": 0.1038,
+    "chunks": 16
+  },
+  {
+    "video": "GC HUB Session_1.mp4",
+    "transcript_path": "transcripts\\GC HUB Session_1.txt",
+    "label": "Keynote",
+    "confidence": 0.1237,
+    "confidence_prob_avg": 0.1337,
+    "chunks": 18
+  },
+  {
+    "video": "GCHUB_BOF_Full_1.mp4",
+    "transcript_path": "transcripts\\GCHUB_BOF_Full_1.txt",
+    "label": "Presentation",
+    "confidence": 0.4649,
+    "confidence_prob_avg": 0.1182,
+    "chunks": 19
+  },
+  {
+    "video": "LuminaX.mp4",
+    "transcript_path": "transcripts\\LuminaX.txt",
+    "label": "Presentation",
+    "confidence": 0.4216,
+    "confidence_prob_avg": 0.1101,
+    "chunks": 17
+  },
+  {
+    "video": "TTNSW CONSTITUTION WORKSHOP 2025.mp4",
+    "transcript_path": "transcripts\\TTNSW CONSTITUTION WORKSHOP 2025.txt",
+    "label": "Presentation",
+    "confidence": 0.5365,
+    "confidence_prob_avg": 0.1109,
+    "chunks": 17
+  }
+]
